@@ -1,103 +1,62 @@
-# Youssef Elboraei — Curriculum Vitae
+# Youssef Elboraei | Technical Portfolio
 
-An interactive CV built from scratch in **HTML, CSS and vanilla JavaScript**. No frameworks, no build
-step, no dependencies, no CDN requests — clone it and open `index.html`.
+An evidence-led portfolio for a student researcher and software developer working across computational science, aviation, robotics and biomedical technology.
 
-**Live:** https://youssef-elboraei-cv.vercel.app
+**Live site:** [youssef-elboraei-cv.vercel.app](https://youssef-elboraei-cv.vercel.app)
 
----
+## What the site contains
 
-## About
+- Nine selected GitHub projects with visual case studies, plus an index of all 17 public repositories
+- Aviation and neuroscience research presented with original technical diagrams
+- A complete 46-course transcript view, six-term performance graph and Regents summary
+- Nine full-resolution credential scans paired with official program references
+- Experience, leadership, capabilities and direct contact links
+- Persistent light and dark themes
+- A responsive scroll narrative with a reduced-motion presentation
 
-STEM Researcher · Software Developer · Aviation, Robotics & Biomedical Technology — Queens, New York.
+The academic view intentionally omits personal identifiers from the source transcript. The 4.0 GPA is the value reported in the CV; the transcript separately reports a 95.29% cumulative average and 41.82 earned credits.
 
-2026 National Recognition Program Awardee and honors student with a 4.0 GPA. Funded aeronautics
-research supported by The Port Authority of New York & New Jersey, Delta Air Lines, American
-Airlines, JFK Millennium Partners, The New Terminal One JFK, and York College of CUNY. College
-coursework in aeronautics (York College, AVIA 250) and human anatomy & physiology (Plaza College),
-alongside 195 hours of ROV training and a MATE ROV regional second place with international
-qualification.
+## Design system
 
-## What's in here
+The visual direction is "instrument editorial": restrained typography, a technical grid, high-contrast surfaces, documentary imagery and an orange flight-path trace that follows the visitor through the portfolio. Motion is used to reveal relationships between projects and evidence, rather than as decoration.
 
-The site covers the full CV — profile, education, skills, research, projects, experience,
-certificates, honors, athletics, freelance services and contact — with the reference-heavy sections
-rendered from data structures in `assets/js/main.js` so they can be filtered and searched.
+## Technology
 
-### Interactive features
+- Semantic HTML
+- Responsive CSS with light and dark design tokens
+- Vanilla JavaScript for tabs, charts, filters, dialogs, navigation and theme persistence
+- Scroll Craft runtime for scroll-linked staging, parallax, reveals and the project pan sequence
+- No application framework or build step
 
-| | |
-|---|---|
-| **Command palette** | <kbd>Ctrl</kbd>+<kbd>K</kbd> — fuzzy search across every section, skill, project and certificate |
-| **Winglet lab** | Toggle a blended winglet and watch induced drag, vortex intensity and fuel burn respond — built around the ~3.4% fuel-consumption reduction documented in the research |
-| **CSTC circuit diagram** | Hover or tab through the cortico-striato-thalamo-cortical loop from the Tourette syndrome research |
-| **Certificate lightbox** | All 9 certificates full size, with zoom, drag-pan, swipe, and <kbd>←</kbd>/<kbd>→</kbd> navigation |
-| **Skills explorer** | 54 skills across 5 domains, filterable and searchable, with a canvas radar chart |
-| **Dive depth gauge** | Scroll position rendered as ocean depth, from the sunlight zone to the midnight zone |
-| **Deep-dive theme** | Ocean-and-white by default, deep-ocean dark mode — press <kbd>T</kbd> |
-| **Project modals** | Full technical breakdown per project, with repository links |
-| Plus | animated ocean canvas, ambient bubbles, scroll reveals, 3D tilt cards, magnetic buttons, animated counters, scroll-spy navigation, copy-to-clipboard, toasts, and a print stylesheet |
+## Local preview
 
-### Keyboard shortcuts
-
-| Action | Keys |
-|---|---|
-| Command palette | <kbd>Ctrl</kbd>+<kbd>K</kbd> |
-| Toggle theme | <kbd>T</kbd> |
-| Jump to section | <kbd>G</kbd> then <kbd>T</kbd>/<kbd>C</kbd>/<kbd>P</kbd>/<kbd>S</kbd>/<kbd>R</kbd>/<kbd>E</kbd> |
-| Certificate prev / next | <kbd>←</kbd> <kbd>→</kbd> |
-| Close any overlay | <kbd>Esc</kbd> |
-| Shortcut reference | <kbd>?</kbd> |
-
-## A note on the skill ratings
-
-The proficiency levels are deliberately conservative. **Advanced** is reserved for tools behind a
-shipped, deployed project; anything at coursework or beginner stage is rated as such rather than
-rounded up. The scale is stated on the page so it reads the way it's meant to.
-
-## Tech
-
-- **HTML5** — semantic landmarks, ARIA roles on every custom widget, `<noscript>` fallback
-- **CSS3** — custom properties for theming, grid and flex layouts, `clamp()` fluid type, container-free responsive design down to 320px
-- **JavaScript (ES6+)** — IIFE modules, `IntersectionObserver` for reveals and counters, `requestAnimationFrame` canvas rendering, focus-trapped overlays, `localStorage` theme persistence
-
-Respects `prefers-reduced-motion` (animations, cursor and canvas effects disable), `prefers-color-scheme`,
-and pauses canvas rendering when the tab is hidden or the hero scrolls out of view.
-
-## Structure
-
-```
-index.html                  markup and content
-assets/
-  css/styles.css            theme tokens, layout, components, print styles
-  js/main.js                data + all interactive modules
-  img/                      portrait and 9 certificate scans (WebP)
-  doc/                      full CV (PDF)
-```
-
-## Running locally
-
-Open `index.html` directly, or serve it:
+Serve the repository with any static web server and open the generated local URL. For example:
 
 ```bash
 python -m http.server 4173
 ```
 
-Then visit `http://localhost:4173`.
+## Structure
+
+```text
+index.html                  page structure and portfolio content
+assets/css/styles.css       design system and responsive layout
+assets/css/scrollcraft.css  scroll runtime styles
+assets/js/main.js           academic data and interaction layer
+assets/js/scrollcraft.js    scroll runtime
+assets/img/projects/        authentic project screenshots
+assets/img/                 portrait and credential scans
+assets/doc/                 downloadable CV
+```
+
+## Accessibility and verification
+
+The site includes keyboard-operable education tabs and credential dialogs, visible focus states, semantic landmarks, descriptive image text, a skip link, responsive navigation, reduced-motion behavior and a print stylesheet. Automated visual checks cover desktop, mobile and reduced-motion scroll states.
 
 ## Contact
 
-- **Email** — youssef.elboraei.2010@gmail.com
-- **GitHub** — [@YoussefElb-Dev](https://github.com/YoussefElb-Dev)
-- **Portfolio** — https://youssef-elboraei-cv.vercel.app
+- [GitHub](https://github.com/YoussefElb-Dev)
+- [Portfolio](https://youssef-elboraei-cv.vercel.app)
+- Email: youssef.elboraei.2010@gmail.com
 
-### Other projects
-
-- [PermitReady](https://github.com/YoussefElb-Dev/PermitReady) — New York DMV exam simulator (React, TypeScript, PWA)
-- [ServiceDesk Simulator](https://github.com/YoussefElb-Dev/ServiceDeskSimulator) — browser-based IT service-desk training environment
-- [YoYoEdits](https://github.com/YoussefElb-Dev/YOYOEdits) — privacy-first browser photo editor
-- [Nutrix](https://github.com/YoussefElb-Dev/Food-Information-Website) — food and nutrition intelligence app
-
----
-
-© Youssef Elboraei. Content, portrait and certificates are personal and not licensed for reuse.
+Content, portrait and credentials belong to Youssef Elboraei and are not licensed for reuse.
