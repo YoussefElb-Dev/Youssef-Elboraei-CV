@@ -6,17 +6,18 @@ An evidence-led portfolio for a student researcher and software developer workin
 
 ## What the site contains
 
-- Nine selected GitHub projects with visual case studies, authentic repository artwork, and an index of all 17 public repositories
+- Nine selected GitHub projects with visual case studies, authentic repository artwork, and a curated index of 13 relevant repositories
 - Aviation and neuroscience research presented with original technical diagrams
-- A complete 46-course transcript view, subject summaries, and an eight-exam Regents comparison against school and NYC benchmarks
-- Nine full-resolution credential scans paired with official program references
+- A complete 46-course transcript view, 20 class-by-class averages, subject summaries, and a collapsed secondary Regents record
+- Nine full-resolution credential scans with expanded descriptions, demonstrated capabilities, and official program references
+- Three generated editorial photographs that establish context for the underwater robotics, applied AI, and programming credentials
 - Experience, leadership, capabilities and direct contact links
 - Persistent light and dark themes
 - A responsive scroll narrative with a reduced-motion presentation
 
 The academic view intentionally omits personal identifiers from the source transcript. The 4.0 GPA is the value reported in the CV; the transcript separately reports a 95.29% cumulative average and 41.82 earned credits.
 
-The education benchmarks use the official [Academy of Medical Technology profile](https://www.schools.nyc.gov/schools/Q309) and the [NYC School Quality Reports dataset](https://data.cityofnewyork.us/Education/School-Quality-Reports-Data/dnpx-dfnc). Citywide values are calculated weighted means using each subject's reported test-taker count; the machine-readable inputs and method are stored in `assets/data/education-benchmarks.json`.
+The education view uses the official [Academy of Medical Technology profile](https://www.schools.nyc.gov/schools/Q309), [NYCPS grading guidance](https://www.schools.nyc.gov/learning/student-journey/grading), and the [NYCPS administrative-data catalog](https://infohub.nyced.org/in-our-schools/working-with-nycps/research-rfoc/available-administrative-data). NYCPS does not publish like-for-like citywide high-school course-grade averages by class, so the site does not invent them. The machine-readable course calculations and the secondary Regents record are stored in `assets/data/education-record.json`.
 
 ## Design system
 
@@ -47,7 +48,7 @@ assets/css/scrollcraft.css  scroll runtime styles
 assets/js/main.js           academic data and interaction layer
 assets/js/scrollcraft.js    scroll runtime
 assets/img/projects/        authentic project screenshots
-assets/img/                 portrait and credential scans
+assets/img/                 portrait, credential scans and editorial context imagery
 assets/doc/                 downloadable CV
 ```
 

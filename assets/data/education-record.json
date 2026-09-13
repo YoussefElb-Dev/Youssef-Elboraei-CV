@@ -1,0 +1,58 @@
+{
+  "school": {
+    "name": "Academy of Medical Technology: A College Board School",
+    "dbn": "27Q309",
+    "district": "27",
+    "borough": "Queens",
+    "grades": "6-12",
+    "profileUrl": "https://www.schools.nyc.gov/schools/Q309"
+  },
+  "transcript": {
+    "date": "2026-09-11",
+    "cumulativeAverage": 95.29,
+    "creditsEarned": 41.82,
+    "courseAverageMethod": "Arithmetic mean of every numeric term mark shown for the same class. Pass-only lab marks are excluded."
+  },
+  "nycCourseGradeAvailability": {
+    "status": "not-public",
+    "note": "NYCPS does not publish like-for-like citywide high-school course-grade averages by class. Student course grades and subject GPA records are listed as restricted administrative research data, and NYCPS allows schools to select from approved grading scales.",
+    "administrativeDataUrl": "https://infohub.nyced.org/in-our-schools/working-with-nycps/research-rfoc/available-administrative-data",
+    "gradingPolicyUrl": "https://www.schools.nyc.gov/learning/student-journey/grading"
+  },
+  "classAverages": [
+    { "class": "English 9", "marks": [100, 96], "average": 98.0 },
+    { "class": "English 10", "marks": [95, 90], "average": 92.5 },
+    { "class": "English 11", "marks": [94, 88], "average": 91.0 },
+    { "class": "Algebra I", "marks": [98, 100], "average": 99.0 },
+    { "class": "Geometry", "marks": [100, 98], "average": 99.0 },
+    { "class": "Algebra II", "marks": [92, 92], "average": 92.0 },
+    { "class": "Math for Health Professions", "marks": [92, 92], "average": 92.0 },
+    { "class": "Living Environment", "marks": [97, 95], "average": 96.0 },
+    { "class": "Earth and Space Science", "marks": [100, 97], "average": 98.5 },
+    { "class": "AP Biology", "marks": [100, 97], "average": 98.5 },
+    { "class": "Chemistry", "marks": [94, 96], "average": 95.0 },
+    { "class": "Global History I", "marks": [96, 95], "average": 95.5 },
+    { "class": "World Civics", "marks": [96, 95], "average": 95.5 },
+    { "class": "US History", "marks": [92, 82], "average": 87.0 },
+    { "class": "Participation in Government", "marks": [94], "average": 94.0 },
+    { "class": "Economics", "marks": [88], "average": 88.0 },
+    { "class": "Spanish I", "marks": [95, 97], "average": 96.0 },
+    { "class": "Drawing", "marks": [90, 90], "average": 90.0 },
+    { "class": "Physical Education", "marks": [99, 100, 100, 95, 95], "average": 97.8 },
+    { "class": "Health and Safety", "marks": [98], "average": 98.0 }
+  ],
+  "regentsRecord": {
+    "visibility": "secondary-collapsed",
+    "publicReferenceUrl": "https://infohub.nyced.org/reports/academics/test-results",
+    "scores": [
+      { "exam": "CC ELA Regents", "score": 90 },
+      { "exam": "US History Framework", "score": 86 },
+      { "exam": "Algebra II Regents", "score": 82 },
+      { "exam": "Living Environment", "score": 88 },
+      { "exam": "Algebra I", "score": 87 },
+      { "exam": "Global History II", "score": 83 },
+      { "exam": "Geometry", "score": 71 },
+      { "exam": "Earth and Space Science", "score": 71 }
+    ]
+  }
+}

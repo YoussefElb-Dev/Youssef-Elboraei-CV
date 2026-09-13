@@ -55,15 +55,27 @@
     ['2023 Term 1', 'Living Environment Lab 1 of 2', 'P', 0.00]
   ];
 
-  const REGENTS_COMPARISON = [
-    ['English', 90, 62.6, 69.5],
-    ['Living Environment', 88, 58.2, 61.3],
-    ['Algebra I', 87, 58.3, 61.1],
-    ['US History', 86, 66.0, 69.9],
-    ['Global History', 83, 63.2, 71.8],
-    ['Algebra II', 82, 55.8, 67.5],
-    ['Geometry', 71, 47.1, 61.1],
-    ['Earth and Space Science', 71, 58.6, 60.5]
+  const CLASS_AVERAGES = [
+    ['English 9', 98.0, 'English'],
+    ['English 10', 92.5, 'English'],
+    ['English 11', 91.0, 'English'],
+    ['Algebra I', 99.0, 'Mathematics'],
+    ['Geometry', 99.0, 'Mathematics'],
+    ['Algebra II', 92.0, 'Mathematics'],
+    ['Math for Health Professions', 92.0, 'Mathematics'],
+    ['Living Environment', 96.0, 'Science'],
+    ['Earth and Space Science', 98.5, 'Science'],
+    ['AP Biology', 98.5, 'Science'],
+    ['Chemistry', 95.0, 'Science'],
+    ['Global History I', 95.5, 'Social studies'],
+    ['World Civics', 95.5, 'Social studies'],
+    ['US History', 87.0, 'Social studies'],
+    ['Participation in Government', 94.0, 'Social studies'],
+    ['Economics', 88.0, 'Social studies'],
+    ['Spanish I', 96.0, 'Language'],
+    ['Drawing', 90.0, 'Arts'],
+    ['Physical Education', 97.8, 'Wellness'],
+    ['Health and Safety', 98.0, 'Wellness']
   ];
 
   const SUBJECT_AVERAGES = [
@@ -74,49 +86,67 @@
 
   const CREDENTIALS = [
     {
-      image: 'cert-vortex-academy-rov.webp', year: '2023', title: 'Vortex Academy ROV Training', issuer: 'Vortex Academy / MATE ROV',
-      detail: '195 hours of remotely operated vehicle training, second place in a regional competition, and international qualification.',
+      image: 'cert-vortex-academy-rov.webp', year: '2023', category: 'Underwater systems', title: 'Vortex Academy ROV Training', issuer: 'Vortex Academy / MATE ROV',
+      summary: 'A 195-hour ROV program that culminated in regional second place and qualification for the international MATE event.',
+      detail: 'This record documents 195 hours of remotely operated vehicle training, regional second place, and international qualification. The program represents sustained work across mechanical assembly, electronics, testing, underwater operations, and team-based engineering under competition constraints.',
+      skills: ['Systems integration', 'ROV operations', 'Team engineering'],
       source: 'https://materovcompetition.org/blog/tag/2023-competition-season'
     },
     {
-      image: 'cert-mate-rov-international.webp', year: '2023', title: 'MATE ROV International Participation', issuer: 'MATE Inspiration for Innovation',
-      detail: 'Certificate of participation for the 2023 international competition in Longmont, Colorado with the Eternal team.',
+      image: 'cert-mate-rov-international.webp', year: '2023', category: 'International competition', title: 'MATE ROV International Participation', issuer: 'MATE Inspiration for Innovation',
+      summary: 'International competition participation in Longmont, Colorado with the Eternal team after advancing from the regional level.',
+      detail: 'The certificate records participation with Team Eternal at the 2023 MATE ROV international competition in Longmont, Colorado. Reaching the international event required coordinated mission execution, equipment readiness, technical communication, and collaboration beyond the regional round.',
+      skills: ['Mission execution', 'Technical communication', 'Team coordination'],
       source: 'https://divein.materovcompetition.org/team-lodging-page'
     },
     {
-      image: 'cert-mate-egypt-regional.webp', year: '2022', title: 'MATE Egypt Regional Competition', issuer: 'MATE ROV / AASTMT',
-      detail: 'Participation in the MATE Egypt Regional ROV Competition hosted at the Arab Academy for Science, Technology and Maritime Transport.',
+      image: 'cert-mate-egypt-regional.webp', year: '2022', category: 'Regional competition', title: 'MATE Egypt Regional Competition', issuer: 'MATE ROV / AASTMT',
+      summary: 'Regional ROV competition experience hosted by the Arab Academy for Science, Technology and Maritime Transport.',
+      detail: 'This certificate verifies participation in the May 2022 MATE Egypt Regional ROV Competition at AASTMT. The event placed classroom engineering into a mission-based environment where vehicle reliability, operator coordination, troubleshooting, and clear documentation matter together.',
+      skills: ['Vehicle reliability', 'Troubleshooting', 'Competition readiness'],
       source: 'https://materovcompetition.org/blog/tag/2022-competition-season'
     },
     {
-      image: 'cert-yesist12.webp', year: '2022', title: "IEEE YESIST'12 Preliminary Round", issuer: 'IEEE-HKN / AASTMT',
-      detail: 'Certificate of participation in the preliminary round at the AASTMT Abu Kir campus.',
+      image: 'cert-yesist12.webp', year: '2022', category: 'Student innovation', title: "IEEE YESIST'12 Preliminary Round", issuer: 'IEEE-HKN / AASTMT',
+      summary: 'Preliminary-round participation at AASTMT Abu Kir in an international platform for student innovation and humanitarian technology.',
+      detail: 'The record confirms participation in the IEEE YESIST12 preliminary round at the AASTMT Abu Kir campus. YESIST12 is structured around young people presenting technology ideas connected to humanitarian and social needs, so the experience emphasizes innovation framing, technical explanation, and teamwork.',
+      skills: ['Innovation framing', 'Presentation', 'Collaborative problem solving'],
       source: 'https://portal.ieeeyesist12.org/'
     },
     {
-      image: 'cert-computer-vision.webp', year: '2022', title: 'Computer Vision: Self-Driving Car', issuer: 'Egypt Makes Electronics',
-      detail: 'Completion of a 30-hour computer vision course focused on a self-driving-car application.',
-      source: 'https://sis.gov.eg/en/presidency/internal-affairs/presidential-initiatives/egypt-makes-electronics/'
+      image: 'cert-computer-vision.webp', year: '2022', category: 'Applied artificial intelligence', title: 'Computer Vision: Self-Driving Car', issuer: 'Egypt Makes Electronics',
+      summary: 'Thirty hours of computer-vision study organized around the practical problem of machine perception for a self-driving car.',
+      detail: 'This certificate verifies completion of a 30-hour computer vision course focused on a self-driving-car application. The applied setting connects camera input and visual interpretation with the larger engineering problem of safe autonomous decision-making.',
+      skills: ['Computer vision', 'Applied AI', 'Autonomous systems'],
+      source: 'https://www.itida.gov.eg/english/Programs/Capacity-Building-EME-Program/Pages/default.aspx'
     },
     {
-      image: 'cert-java-programming.webp', year: '2022', title: 'Introduction to Programming Using Java', issuer: 'Arab Academy for Science, Technology and Maritime Transport',
-      detail: '48 hours across 16 sessions with a final grade of A.',
+      image: 'cert-java-programming.webp', year: '2022', category: 'Programming foundations', title: 'Introduction to Programming Using Java', issuer: 'Arab Academy for Science, Technology and Maritime Transport',
+      summary: 'A 48-hour, 16-session introduction to programming completed with a final grade of A.',
+      detail: 'The AASTMT certificate records 48 hours across 16 sessions and a final grade of A. The course established a formal programming foundation through Java and strengthened the structured problem-solving habits that support later work in web, mobile, and technical software projects.',
+      skills: ['Java foundations', 'Problem decomposition', 'Structured programming'],
       source: 'https://aast.edu/en/'
     },
     {
-      image: 'cert-machine-learning.webp', year: '2022', title: 'Machine Learning Internship', issuer: 'Egypt Makes Electronics / ITIDA',
-      detail: 'Completion of a verified 50-hour machine learning internship track.',
-      source: 'https://sis.gov.eg/en/presidency/internal-affairs/presidential-initiatives/egypt-makes-electronics/'
+      image: 'cert-machine-learning.webp', year: '2022', category: 'Applied artificial intelligence', title: 'Machine Learning Internship', issuer: 'Egypt Makes Electronics / ITIDA',
+      summary: 'A verified 50-hour internship track connecting machine-learning study with Egypt Makes Electronics capacity building.',
+      detail: 'This record verifies completion of a 50-hour machine learning internship. Its Egypt Makes Electronics context connects the training to a wider national program focused on practical technical capacity in electronic systems, embedded software, and advanced engineering work.',
+      skills: ['Machine learning', 'Technical practice', 'Independent study'],
+      source: 'https://www.itida.gov.eg/english/Programs/Capacity-Building-EME-Program/Pages/default.aspx'
     },
     {
-      image: 'cert-micromouse.webp', year: '2022', title: 'Micromouse Challenge Achievement', issuer: 'Egypt Makes Electronics Innovation Hub',
-      detail: 'Recognition for achievement in the junior project-based open-source robotics challenge.',
-      source: 'https://sis.gov.eg/en/presidency/internal-affairs/presidential-initiatives/egypt-makes-electronics/'
+      image: 'cert-micromouse.webp', year: '2022', category: 'Autonomous robotics', title: 'Micromouse Challenge Achievement', issuer: 'Egypt Makes Electronics Innovation Hub',
+      summary: 'Achievement recognition in a junior, project-based open-source robotics challenge centered on autonomous maze navigation.',
+      detail: 'The certificate recognizes achievement in the junior Micromouse robotics challenge. The format combines a compact physical build with sensing, movement, path planning, repeated testing, and rapid debugging inside a constrained maze environment.',
+      skills: ['Autonomous robotics', 'Path planning', 'Iterative testing'],
+      source: 'https://www.itida.gov.eg/english/Programs/Capacity-Building-EME-Program/Pages/default.aspx'
     },
     {
-      image: 'cert-robofest.webp', year: '2020', title: 'Robofest World Championship: RoboArts', issuer: 'Lawrence Technological University',
-      detail: 'World Championship certificate of achievement for Jr. RoboArts team Robodance 3737-1.',
-      source: 'https://www.robofest.net/index.php/component/content/article/world-championship-2?Itemid=435&catid=2'
+      image: 'cert-robofest.webp', year: '2020', category: 'Creative robotics', title: 'Robofest World Championship: RoboArts', issuer: 'Lawrence Technological University',
+      summary: 'World Championship recognition for Jr. RoboArts team Robodance 3737-1 during the 2020 online international program.',
+      detail: 'This certificate records achievement in the Jr. RoboArts category as part of Team Robodance 3737-1. Robofest combines engineering with creative performance; the 2020 World Championship moved online while retaining international judging and formal category events.',
+      skills: ['Creative robotics', 'Performance design', 'International collaboration'],
+      source: 'https://www.robofest.net/index.php/prior-robofests/prior-year-world-championships'
     }
   ];
 
@@ -183,17 +213,14 @@
     render();
   }
 
-  function renderRegentsComparison() {
-    const host = $('#regentsComparison');
+  function renderClassAverages() {
+    const host = $('#classAverages');
     if (!host) return;
-    host.innerHTML = REGENTS_COMPARISON.map(([subject, student, school, city]) => `
-      <article class="comparison-row" aria-label="${escapeHTML(subject)}: Youssef ${student}, Academy of Medical Technology ${school.toFixed(1)}, NYC weighted mean ${city.toFixed(1)}">
-        <h4>${escapeHTML(subject)}</h4>
-        <div class="comparison-bars" aria-hidden="true">
-          <div class="comparison-bar comparison-bar--student"><i style="--score:${student}"></i><strong>${student}</strong></div>
-          <div class="comparison-bar comparison-bar--school"><i style="--score:${school}"></i><strong>${school.toFixed(1)}</strong></div>
-          <div class="comparison-bar comparison-bar--city"><i style="--score:${city}"></i><strong>${city.toFixed(1)}</strong></div>
-        </div>
+    host.innerHTML = CLASS_AVERAGES.map(([course, score, discipline]) => `
+      <article class="class-average" role="listitem" aria-label="${escapeHTML(course)} course average: ${score.toFixed(1)}">
+        <div><span>${escapeHTML(discipline)}</span><h4>${escapeHTML(course)}</h4></div>
+        <div class="class-average__bar" aria-hidden="true"><i style="--score:${score}"></i></div>
+        <strong>${score.toFixed(1)}</strong>
       </article>`).join('');
   }
 
@@ -244,9 +271,11 @@
       <article class="credential-card" data-sc-in>
         <figure><img src="assets/img/${credential.image}" width="1200" height="850" loading="lazy" decoding="async" alt="${escapeHTML(credential.title)} certificate scan"></figure>
         <div class="credential-card__body">
-          <p>${credential.year} / Verified record</p>
+          <p>${credential.year} / ${escapeHTML(credential.category)}</p>
           <h3>${escapeHTML(credential.title)}</h3>
-          <p>${escapeHTML(credential.issuer)}</p>
+          <p class="credential-card__issuer">${escapeHTML(credential.issuer)}</p>
+          <p class="credential-card__summary">${escapeHTML(credential.summary)}</p>
+          <ul class="credential-card__skills" aria-label="What this credential demonstrates">${credential.skills.map((skill) => `<li>${escapeHTML(skill)}</li>`).join('')}</ul>
           <div class="credential-card__actions">
             <button type="button" data-credential-open="${index}">View certificate</button>
             <a href="${credential.source}" target="_blank" rel="noreferrer">Issuer reference</a>
@@ -262,6 +291,7 @@
       $('#credentialIssuer').textContent = `${credential.year} / ${credential.issuer}`;
       $('#credentialTitle').textContent = credential.title;
       $('#credentialDetail').textContent = credential.detail;
+      $('#credentialSkills').innerHTML = credential.skills.map((skill) => `<li>${escapeHTML(skill)}</li>`).join('');
       $('#credentialSource').href = credential.source;
       dialog.showModal();
       $('#credentialClose')?.focus();
@@ -287,6 +317,8 @@
     ].map(([id, label]) => ({ id, label, element: document.getElementById(id) })).filter((entry) => entry.element);
     const path = $('#flightPath');
     const plan = $('#flightPlan');
+    const basePath = $('.flight-plan__base', plan);
+    const nodes = $$('[data-flight-node]', plan);
     const label = $('#flightLabel');
     const percent = $('#flightPercent');
     const navLinks = $$('#siteNav a');
@@ -294,6 +326,19 @@
     const length = path.getTotalLength();
     path.style.strokeDasharray = `${length}`;
     let queued = false;
+
+    const alignNodes = () => {
+      const svg = basePath?.ownerSVGElement;
+      const viewBox = svg?.viewBox?.baseVal;
+      if (!basePath || !viewBox || !nodes.length) return;
+      const baseLength = basePath.getTotalLength();
+      const intervals = Math.max(1, nodes.length - 1);
+      nodes.forEach((node, index) => {
+        const point = basePath.getPointAtLength(baseLength * (index / intervals));
+        node.style.setProperty('--node-x', `${((point.x - viewBox.x) / viewBox.width) * 100}%`);
+        node.style.setProperty('--node-y', `${((point.y - viewBox.y) / viewBox.height) * 100}%`);
+      });
+    };
 
     const update = () => {
       queued = false;
@@ -306,7 +351,7 @@
       const active = sections[activeIndex];
       if (label) label.textContent = active.label;
       if (percent) percent.textContent = `${String(Math.round(progress * 100)).padStart(2, '0')}%`;
-      $$('[data-flight-node]').forEach((node, index) => node.classList.toggle('is-visited', index <= activeIndex));
+      nodes.forEach((node, index) => node.classList.toggle('is-visited', index <= activeIndex));
       navLinks.forEach((link) => link.classList.toggle('is-active', link.getAttribute('href') === `#${active.id}`));
       plan.dataset.scVerifyState = `${active.id}:${Math.round(progress * 100)}`;
     };
@@ -315,7 +360,8 @@
       if (!queued) { queued = true; requestAnimationFrame(update); }
     };
     window.addEventListener('scroll', requestUpdate, { passive: true });
-    window.addEventListener('resize', requestUpdate, { passive: true });
+    window.addEventListener('resize', () => { alignNodes(); requestUpdate(); }, { passive: true });
+    alignNodes();
     update();
   }
 
@@ -334,7 +380,7 @@
   initializeTheme();
   initializeNavigation();
   renderCourseTable();
-  renderRegentsComparison();
+  renderClassAverages();
   renderSubjectBars();
   initializeEducationTabs();
   renderCredentials();

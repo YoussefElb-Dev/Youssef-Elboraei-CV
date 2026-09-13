@@ -58,7 +58,7 @@ The user explicitly requested a complete visual and content overhaul, said to us
 
 ## Peak
 
-"The flight path I had been following turned into a clear school-and-city academic benchmark, then every claim opened into evidence."
+"The flight path I had been following opened into his real class-by-class record, then every credential explained both the work and the evidence."
 
 The peak lives across the Education and Credentials transition. It has the densest real data, the clearest transformation, and the strongest proof.
 
@@ -68,7 +68,7 @@ It's the portfolio where your scroll draws a flight path through one student's d
 
 ## Authored silence
 
-The opening of Education deliberately drops ambient motion and increases white space before the grouped Regents comparison appears. It is a reading pause, not dead scroll.
+The opening of Education deliberately drops ambient motion and increases white space before the class-average ledger appears. It is a reading pause, not dead scroll.
 
 ## Grammar and score
 
@@ -86,7 +86,7 @@ Why the other seven lose:
 - Split stage forces a false binary onto an interdisciplinary story.
 - Rhythmic cutlist moves too quickly for transcript and credential detail.
 
-Signature move: The persistent Flight Plan trace stamps sections as visited, threads together authentic screenshots and source-backed records, and ends as a linked evidence index. It is built locally and does not modify the Scroll Craft engine.
+Signature move: The persistent Flight Plan trace stamps sections as visited, threads together authentic screenshots, class-level academic records, and source-backed credentials, and ends as a linked evidence index. It is built locally and does not modify the Scroll Craft engine.
 
 Fingerprint gate: the registry is empty. This first build clears by default.
 
@@ -95,7 +95,7 @@ Fingerprint gate: the registry is empty. This first build clears by default.
 | Identity | parallax + flow | Gives the real portrait dimensional presence without turning the person into a generated scene. |
 | Range | pan | Sideways travel reads as breadth and lets projects keep a museum-label schema. |
 | Depth | reveal + flow | Technical diagrams and research claims appear as state changes rather than marketing cards. |
-| Record | tabs + grouped comparison bars | Real academic numbers land clearly against school and citywide benchmarks without turning a chronological change into the headline. |
+| Record | tabs + class-average ledger | Real classroom marks become the academic headline while the Regents record remains available as collapsed secondary evidence. |
 | Evidence | reveal + lightbox | Certificate scans remain the primary evidence, with direct issuer links beside them. |
 | Readiness | flow + in | Administrative detail stays concise and does not consume cinematic scroll. |
 | Contact | fixed-hold close | The final action resolves and remains visible without a magnetic button or spotlight. |
@@ -103,3 +103,5 @@ Fingerprint gate: the registry is empty. This first build clears by default.
 ## Revision note, September 13, 2026
 
 Direct user feedback: remove the orange placeholder project panels, repair alignment, replace the declining term trend with bars, and compare personal grades with public school and NYC data. The revision preserves the gallery grammar and flight-plan signature, uses authentic Medica and Auralis repository brand assets, and reframes the education peak around eight like-for-like Regents comparisons from the 2024-25 NYCPS School Quality Reports.
+
+Follow-up revision: make actual class averages the primary academic visual, keep Regents scores but reduce their prominence, research NYC class-grade averages, and deepen every certificate and achievement. NYCPS confirms that the requested class-grade records are restricted rather than public, so the page explains that limitation instead of fabricating city averages. Three professional editorial images add visual context while the original certificate scans remain the evidence. The repository ledger is deliberately reduced to 13 relevant entries, and every Flight Plan node now derives its x/y position from the SVG path so the bubbles stay on the curve across viewports.
