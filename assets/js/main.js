@@ -55,9 +55,15 @@
     ['2023 Term 1', 'Living Environment Lab 1 of 2', 'P', 0.00]
   ];
 
-  const TERM_AVERAGES = [
-    ['2023 T1', 97.47], ['2023 T2', 96.69], ['2024 T1', 98.00],
-    ['2024 T2', 97.12], ['2025 T1', 92.31], ['2025 T2', 90.15]
+  const REGENTS_COMPARISON = [
+    ['English', 90, 62.6, 69.5],
+    ['Living Environment', 88, 58.2, 61.3],
+    ['Algebra I', 87, 58.3, 61.1],
+    ['US History', 86, 66.0, 69.9],
+    ['Global History', 83, 63.2, 71.8],
+    ['Algebra II', 82, 55.8, 67.5],
+    ['Geometry', 71, 47.1, 61.1],
+    ['Earth and Space Science', 71, 58.6, 60.5]
   ];
 
   const SUBJECT_AVERAGES = [
@@ -177,29 +183,18 @@
     render();
   }
 
-  function renderTermChart() {
-    const chart = $('#termChart');
-    if (!chart) return;
-    const width = 920;
-    const height = 420;
-    const margin = { top: 42, right: 34, bottom: 68, left: 54 };
-    const minY = 88;
-    const maxY = 100;
-    const x = (index) => margin.left + index * ((width - margin.left - margin.right) / (TERM_AVERAGES.length - 1));
-    const y = (value) => margin.top + ((maxY - value) / (maxY - minY)) * (height - margin.top - margin.bottom);
-    const points = TERM_AVERAGES.map(([, value], index) => [x(index), y(value)]);
-    const trend = points.map(([px, py], index) => `${index ? 'L' : 'M'}${px.toFixed(1)} ${py.toFixed(1)}`).join(' ');
-    const baseY = height - margin.bottom;
-    const area = `${trend} L${points.at(-1)[0].toFixed(1)} ${baseY} L${points[0][0].toFixed(1)} ${baseY} Z`;
-    const grid = [88, 92, 96, 100].map((value) => {
-      const gridY = y(value).toFixed(1);
-      return `<path class="grid" d="M${margin.left} ${gridY}H${width - margin.right}"/><text x="${margin.left - 13}" y="${Number(gridY) + 5}" text-anchor="end">${value}</text>`;
-    }).join('');
-    const marks = TERM_AVERAGES.map(([chartLabel, value], index) => {
-      const [pointX, pointY] = points[index];
-      return `<circle class="point" cx="${pointX.toFixed(1)}" cy="${pointY.toFixed(1)}" r="7"/><text class="value" x="${pointX.toFixed(1)}" y="${(pointY - 20).toFixed(1)}" text-anchor="middle">${value.toFixed(2)}</text><text x="${pointX.toFixed(1)}" y="${height - 27}" text-anchor="middle">${chartLabel}</text>`;
-    }).join('');
-    chart.innerHTML = `${grid}<path class="area" d="${area}"/><path class="trend" d="${trend}"/>${marks}`;
+  function renderRegentsComparison() {
+    const host = $('#regentsComparison');
+    if (!host) return;
+    host.innerHTML = REGENTS_COMPARISON.map(([subject, student, school, city]) => `
+      <article class="comparison-row" aria-label="${escapeHTML(subject)}: Youssef ${student}, Academy of Medical Technology ${school.toFixed(1)}, NYC weighted mean ${city.toFixed(1)}">
+        <h4>${escapeHTML(subject)}</h4>
+        <div class="comparison-bars" aria-hidden="true">
+          <div class="comparison-bar comparison-bar--student"><i style="--score:${student}"></i><strong>${student}</strong></div>
+          <div class="comparison-bar comparison-bar--school"><i style="--score:${school}"></i><strong>${school.toFixed(1)}</strong></div>
+          <div class="comparison-bar comparison-bar--city"><i style="--score:${city}"></i><strong>${city.toFixed(1)}</strong></div>
+        </div>
+      </article>`).join('');
   }
 
   function renderSubjectBars() {
@@ -339,7 +334,7 @@
   initializeTheme();
   initializeNavigation();
   renderCourseTable();
-  renderTermChart();
+  renderRegentsComparison();
   renderSubjectBars();
   initializeEducationTabs();
   renderCredentials();

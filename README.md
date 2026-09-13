@@ -6,15 +6,17 @@ An evidence-led portfolio for a student researcher and software developer workin
 
 ## What the site contains
 
-- Nine selected GitHub projects with visual case studies, plus an index of all 17 public repositories
+- Nine selected GitHub projects with visual case studies, authentic repository artwork, and an index of all 17 public repositories
 - Aviation and neuroscience research presented with original technical diagrams
-- A complete 46-course transcript view, six-term performance graph and Regents summary
+- A complete 46-course transcript view, subject summaries, and an eight-exam Regents comparison against school and NYC benchmarks
 - Nine full-resolution credential scans paired with official program references
 - Experience, leadership, capabilities and direct contact links
 - Persistent light and dark themes
 - A responsive scroll narrative with a reduced-motion presentation
 
 The academic view intentionally omits personal identifiers from the source transcript. The 4.0 GPA is the value reported in the CV; the transcript separately reports a 95.29% cumulative average and 41.82 earned credits.
+
+The education benchmarks use the official [Academy of Medical Technology profile](https://www.schools.nyc.gov/schools/Q309) and the [NYC School Quality Reports dataset](https://data.cityofnewyork.us/Education/School-Quality-Reports-Data/dnpx-dfnc). Citywide values are calculated weighted means using each subject's reported test-taker count; the machine-readable inputs and method are stored in `assets/data/education-benchmarks.json`.
 
 ## Design system
 
