@@ -2,7 +2,7 @@
 
 An evidence-led portfolio for a student researcher and software developer working across computational science, aviation, robotics and biomedical technology.
 
-**Live site:** [youssef-elboraei-cv.vercel.app](https://youssef-elboraei-cv.vercel.app)
+**Live site:** [youssef-elboraei-cv.youssef-elboraei-2010.workers.dev](https://youssef-elboraei-cv.youssef-elboraei-2010.workers.dev)
 
 ## What the site contains
 
@@ -59,7 +59,7 @@ The site includes keyboard-operable education tabs and credential dialogs, visib
 ## Contact
 
 - [GitHub](https://github.com/YoussefElb-Dev)
-- [Portfolio](https://youssef-elboraei-cv.vercel.app)
+- [Portfolio](https://youssef-elboraei-cv.youssef-elboraei-2010.workers.dev)
 - Email: youssef.elboraei.2010@gmail.com
 
 Content, portrait and credentials belong to Youssef Elboraei and are not licensed for reuse.
